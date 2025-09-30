@@ -13,7 +13,7 @@ Your go-to hub for UK radio station profiles, streaming links, and news.
 
 ---
 
-## 📻 Featured Networks
+## 📻 Featured Radio Networks
 Some of the major UK radio networks featured on UKRadio:  
 - [**BBC**](https://ukradio.live/networks/bbc/)  
 - [**Capital**](https://ukradio.live/networks/capital/)  
